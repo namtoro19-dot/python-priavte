@@ -1,0 +1,16 @@
+student_id,name,class,city,giải tích,triết,dstt
+1,Nguyen Van A,AI01,Ha Noi,8.5,9.0,8.0
+2,Tran Thi B,AI01,Da Nang,7.0,7.5,7.5
+3,Le Van C,AI02,Hai Phong,9.0,8.5,9.5
+4,Pham Thi D,AI02,Ha Noi,6.5,6.0,6.0
+5,Hoang Van E,AI03,Hue,5.0,5.5,4.0
+6,Vu Thi F,AI01,Ha Noi,9.5,9.0,9.0
+7,Dang Van G,AI02,Da Nang,,7.0,8.0
+8,Bui Thi H,AI03,Can Tho,7.5,,7.0
+9,Do Van I,AI01,Hai Phong,6.0,6.5,
+10,Ngo Thi K,AI02,Ha Noi,8.0,7.5,8.5
+11,Duong Van L,AI03,Da Nang,3.5,4.5,3.0
+12,Ly Thi M,AI01,Hue,7.5,8.0,7.0
+13,Trinh Van N,AI02,Can Tho,9.0,9.5,10.0
+14,Dao Thi O,AI03,Ha Noi,4.5,5.0,5.5
+15,Luong Van P,AI03,Da Nang,2.0,3.0,1.5
